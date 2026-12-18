@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Secrets - never commit
+pypi-upload.txt
+.pypirc
+*.token
+
+# Local test databases
+*.db
+*.db-wal
+*.db-shm
+demo_app.db*
+demo_recover.db*
+test_db.sqlite3
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store

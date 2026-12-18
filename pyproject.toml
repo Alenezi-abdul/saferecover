@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "saferecover"
+version = "0.1.0"
+description = "Account recovery that is safe by default: race-safe reset codes, per-account locking, waiting period, this-wasn't-me cancel, post-reset freeze. SQLite and PostgreSQL."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "Apache-2.0"}
+authors = [{name = "Abdulaziz Jadeer"}]
+keywords = ["password reset", "account recovery", "security", "race condition", "authentication"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Topic :: Security",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.optional-dependencies]
+postgres = ["psycopg[binary]>=3.1"]
+
+[project.urls]
+Homepage = "https://github.com/Alenezi-abdul/saferecover"
+Repository = "https://github.com/Alenezi-abdul/saferecover"
+
+[tool.setuptools]
+py-modules = ["saferecover"]
